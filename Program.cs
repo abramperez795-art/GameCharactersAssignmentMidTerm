@@ -82,20 +82,23 @@ while (true)
             break;
         case "7":
             Console.WriteLine("Enter Donkey Kong Character ID to edit:");
-             var editInput = Console.ReadLine();
+            var editInput = Console.ReadLine();
             if (string.IsNullOrEmpty(editInput) || !ulong.TryParse(editInput, out ulong editId))
             {
                 Console.WriteLine("Invalid ID input.");
                 break;
             }
-               int dkIndex = donkeyKongList.FindIndex(x => x.Id == editId);
+            int dkIndex = donkeyKongList.FindIndex(x => x.Id == editId);
             if (dkIndex == -1)
             {
                 Console.WriteLine("Character not found.");
                 break;
             }
             Console.WriteLine("Enter new details for this Donkey Kong character:");
-             donkeyKongList[dkIndex] = InputDonkeyKongCharacter();
+            donkeyKongList[dkIndex] = InputDonkeyKongCharacter();
+            File.WriteAllText("dk.json", JsonSerializer.Serialize(donkeyKongList));
+            Console.WriteLine("Character updated successfully!");
+            break;
     }
 
 }
