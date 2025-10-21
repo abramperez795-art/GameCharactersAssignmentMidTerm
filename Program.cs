@@ -94,6 +94,7 @@ while (true)
                 Console.WriteLine("Character not found.");
                 break;
             }
+            Console.WriteLine("Enter new details for this Donkey Kong character:");
 
     }
 
