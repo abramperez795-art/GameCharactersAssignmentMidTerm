@@ -88,6 +88,12 @@ while (true)
                 Console.WriteLine("Invalid ID input.");
                 break;
             }
+               int dkIndex = donkeyKongList.FindIndex(x => x.Id == editId);
+            if (dkIndex == -1)
+            {
+                Console.WriteLine("Character not found.");
+                break;
+            }
 
     }
 
