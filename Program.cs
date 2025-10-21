@@ -99,6 +99,11 @@ while (true)
             File.WriteAllText("dk.json", JsonSerializer.Serialize(donkeyKongList));
             Console.WriteLine("Character updated successfully!");
             break;
+
+            
+              default:
+            Console.WriteLine("Invalid menu option.");
+            break;
     }
 
 }
