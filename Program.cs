@@ -82,7 +82,12 @@ while (true)
             break;
         case "7":
             Console.WriteLine("Enter Donkey Kong Character ID to edit:");
-
+             var editInput = Console.ReadLine();
+            if (string.IsNullOrEmpty(editInput) || !ulong.TryParse(editInput, out ulong editId))
+            {
+                Console.WriteLine("Invalid ID input.");
+                break;
+            }
 
     }
 
