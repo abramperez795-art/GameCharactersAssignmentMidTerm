@@ -95,7 +95,7 @@ while (true)
                 break;
             }
             Console.WriteLine("Enter new details for this Donkey Kong character:");
-
+             donkeyKongList[dkIndex] = InputDonkeyKongCharacter();
     }
 
 }
